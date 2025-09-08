@@ -1,15 +1,15 @@
 # Martian Robots
 
-A simple Go program which simulates a robot moving about mars, 
+A simple Go program which simulates a robot moving about Mars, 
 following the given instructions and not falling 
-to its demise if it picks up on the scent of a fallen bretheren.
+to its demise if it picks up on the scent of a fallen brethren.
 
 Instructions are read from stdin (`os.Stdin`) and should follow the predefined format.
 
 ## Structure
 
 `main.go` - Parses input from `os.Stdin` to set up and execute the simulation
-`mars.go`, `robot.go` - Holds the application logic for robots and the bounding 'mars'
+`mars.go`, `robot.go` - Holds the application logic for robots and the bounding 'Mars'
 
 ## Run Instructions
 
@@ -23,7 +23,7 @@ In the repository, compile and execute the code:
 $ go run .
 ```
 
-Type your input starting with the grid top-right coordinate, followed by the initial coordinates, orientation, followed by the instructions, ie:
+Type your input starting with the grid top-right coordinate, followed by the initial coordinates, orientation, followed by the instructions, i.e.:
 
 ```
 5 5
@@ -31,7 +31,7 @@ Type your input starting with the grid top-right coordinate, followed by the ini
 FLRFLR
 ```
 
-After the instruction press enter to get the resulting new position of the robot.
+After the instructions, press enter to get the resulting new position of the robot.
 
 Now input the next robot's initial coordinates, orientation, followed by the instructions.
 
